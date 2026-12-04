@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms anonymous_icrc1_transfer_rejected
+#print axioms anonymous_stake_rejected
+#print axioms invalid_mldsa65_lengths_rejected
+#print axioms icrc1_transfer_fee_accounting
+#print axioms stake_neuron_power_bounded
+end LeanVerify
